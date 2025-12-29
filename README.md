@@ -1,3 +1,5 @@
+Hey ! Y'all 
+
 # Simple Calculator 🔢
 
 A simple calculator built using **HTML, CSS, and JavaScript**.
@@ -30,4 +32,5 @@ simple-calculator/
 Perfect beginner project to practice DOM manipulation and JavaScript basics.
 
 ---
-Made with ❤️ by Harshit Singh
+Made with ❤️ by Harshit
+
