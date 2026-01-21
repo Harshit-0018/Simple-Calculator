@@ -1,4 +1,4 @@
-Hey ! Y'all 
+Hey ! 
 
 # Simple Calculator 🔢
 
@@ -32,5 +32,5 @@ simple-calculator/
 Perfect beginner project to practice DOM manipulation and JavaScript basics.
 
 ---
-Made with ❤️ by Harshit
+Made by Harshit
 
